@@ -1,4 +1,5 @@
-How to use the fees register in developer machine?
+# How to use the fees register in developer machine?
+
 Please use v2 version of API. 
 Docker image is available for developer machines. Our fees reigster docker compose should help you
 
