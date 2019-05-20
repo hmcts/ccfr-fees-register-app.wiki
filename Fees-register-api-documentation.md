@@ -5,7 +5,7 @@ The API also enables the support for new fees creation and managing fees life cy
 
 
 
-Fees-register cnp environment details can be found below:
+### Fees-register cnp environment details can be found below:
 
 https://tools.hmcts.net/confluence/display/RP/Fees+and+Pay+Environments
 
