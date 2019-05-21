@@ -18,11 +18,11 @@ https://portal.azure.com/#@HMCTS.NET/resource/subscriptions/1c4f0704-a29e-403d-b
 1. az login
 2. az acr login --name hmcts set --subscription DCD-CNP-DEV
 3. clone the fees-register repo
-4. From within the fees-register directory run the below command.
+4. From within the fees-register directory run the below command
    ```
    docker-compose pull fees-api fees-database && docker-compose up -d fees-database fees-api 
     ```
-5. swagger should be accessible on the port 8182
+5. swagger should be accessible on the port 8182 
 
 
 ### Fees-register integration
@@ -42,3 +42,5 @@ Here the client is invoking /fees end-point to retrieve all fees. Map the end-po
         
     ....    
 ```
+
+The other rest end-points can be invoked similarly with the required details.
