@@ -22,7 +22,7 @@ https://portal.azure.com/#@HMCTS.NET/resource/subscriptions/1c4f0704-a29e-403d-b
    ```
    docker-compose pull fees-api fees-database && docker-compose up -d fees-database fees-api 
     ```
-
+5. swagger should be accessible on the port 8182
 
 
 ### Fees-register integration
