@@ -40,7 +40,7 @@ https://portal.azure.com/#@HMCTS.NET/resource/subscriptions/1c4f0704-a29e-403d-b
    docker-compose pull fees-api fees-database && docker-compose up -d fees-database fees-api 
     ```
 
-### Fees-register integration
+### Fees-register integration by the other services and components
 Below the sample code snippet showing fees-register integration using Feign client
 
 Here the client is invoking /fees end-point to retrieve all fees. Map the end-point response into the dto respectively.
