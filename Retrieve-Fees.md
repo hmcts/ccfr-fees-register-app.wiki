@@ -15,5 +15,5 @@ It might respond you like this.
 
 
 ## Fee-register confluence page.
-How to search for different fees and usage of the different end-points can be found below.
+Fee search and lookup for different fees and usage of the different end-points can be found below.
 https://tools.hmcts.net/confluence/display/RP/FeesRegister+New+API+Changes
