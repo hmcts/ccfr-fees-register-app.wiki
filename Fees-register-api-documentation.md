@@ -3,6 +3,8 @@ Fees-register API is used for lookup/search for payable fees by different servic
 The API also enables the support for new fees creation and managing fees life cycle through front-end.
 
 
+### Fees-register high level design 
+https://tools.hmcts.net/confluence/display/RP/Fees+Register
 
 ### Fees-register cnp environment details can be found below:
 https://tools.hmcts.net/confluence/display/RP/Fees+and+Pay+Environments
@@ -22,8 +24,6 @@ https://portal.azure.com/#@HMCTS.NET/resource/subscriptions/1c4f0704-a29e-403d-b
    ```
    docker-compose pull fees-api fees-database && docker-compose up -d fees-database fees-api 
     ```
-5. swagger should be accessible on the port 8182 
-
 
 ### Fees-register integration
 Below the sample code snippet showing fees-register integration using Feign client
@@ -44,3 +44,8 @@ Here the client is invoking /fees end-point to retrieve all fees. Map the end-po
 ```
 
 The other rest end-points can be invoked similarly with the required details.
+
+
+#### Link to Fee-register confluence page.
+https://tools.hmcts.net/confluence/display/RP/FeesRegister+New+API+Changes
+
