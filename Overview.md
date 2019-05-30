@@ -7,8 +7,6 @@ The roles for Fee-register users.
 2. freg-approver : The user with role can approve a draft fee.
 
 
-
-
 #### Link to Fee-register confluence page.
 How to search for different fees and usage of the different end-points can be found below.
 https://tools.hmcts.net/confluence/display/RP/FeesRegister+New+API+Changes
