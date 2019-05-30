@@ -15,7 +15,8 @@ Fees-register docker image can be located by accessing the below link.
 
 
 ## Docker-compose yaml
-```version: '2.1'
+```
+version: '2.1'
 
 services:
   fees-api:
@@ -53,4 +54,5 @@ services:
 
 volumes:
   fees-database-data:
+
 ```
